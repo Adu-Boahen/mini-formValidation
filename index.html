@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <!---link to stylesheet-->
+    <link rel="stylesheet" href="style.css">
+    <!---link to font-->
+    <link rel="stylesheet" href="assets/font/JMH Typewriter dry-Thin.otf">
+    <link rel="stylesheet" href="assets/font/JMH Typewriter dry-Black.otf">
+
+</head>
+
+<body>
+    <!---section where form will be displayed-->
+    <section class="formPage">
+        <main>
+
+            <div class="createAccountPage">
+                <!--welcome text area-->
+                <div class="welcomeText">
+                    <h1>Form Sign Up</h1>
+                    <p>Fill in the form to create account</p>
+                    <p>Have an account already?</p>
+                    <button class="goToSignInPageBtn">Sign In</button>
+                </div>
+                <!---form section area-->
+                <div class="theForm">
+                    <h1>Create Account</h1>
+                    <!--other sign up options-->
+                    <div class="otherOptions">
+                        <img src="assets/icons/github.png" alt="google" onclick="otherOptions()">
+                        <img src="assets/icons/facebook-app-symbol.png" alt="facebook" onclick="otherOptions()">
+                        <img src="assets/icons/instagram (1).png" alt="instagram" onclick="otherOptions()">
+                        <img src="assets/icons/github.png" alt="github" onclick="otherOptions()">
+                    </div>
+                    <p>or use email for registeration</p>
+                    <!---form--->
+                    <form class="createAccountForm">
+                        <input type="text" name="userName" id="userName" placeholder="Name">
+                        <input type="email" name="userEmail" id="userEmail" placeholder="Email">
+                        <input type="password" name="userPassword" id="userPassword" placeholder="Password">
+                        <button class="signUPBtn">SIGN UP</button>
+                    </form>
+                </div>
+            </div>
+
+
+
+            <!--sign in page-->
+            <div class="signInPage">
+                <!---form section area-->
+                <div class="theForm">
+                    <h1>Sign In Here</h1>
+                    <!--other sign up options-->
+                    <div class="otherOptions">
+                        <img src="assets/icons/github.png" alt="google" onclick="otherOptions()">
+                        <img src="assets/icons/facebook-app-symbol.png" alt="facebook" onclick="otherOptions()">
+                        <img src="assets/icons/instagram (1).png" alt="instagram" onclick="otherOptions()">
+                        <img src="assets/icons/github.png" alt="github" onclick="otherOptions()">
+                    </div>
+                    <p>or use email and password</p>
+                    <!---form--->
+                    <form class="signInForm">
+                        <input type="email" name="userEmail" id="userEmailL" placeholder="Email">
+                        <input type="password" name="userPassword" id="userPasswordL" placeholder="Password">
+                        <button class="signInPBtn">SIGN IN</button>
+                    </form>
+
+                </div>
+
+                <!--welcome text area-->
+                <div class="welcomeText">
+                    <h1>Form Sign In</h1>
+                    <p>New here? </p>
+                    <p>Sign up to have your account</p>
+                    <button class="goToSignUpPageBtn">Sign Up</button>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!---link to javscript file-->
+    <script src="main.js"></script>
+</body>
+
+</html>
